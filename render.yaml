@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: bot-whatsapp-turnos
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: ENABLE_REMINDERS
+        value: true
+      - key: USE_SQLITE
+        value: true
